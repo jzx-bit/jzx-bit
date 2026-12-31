@@ -15,18 +15,12 @@
 
 ## <img src="./assets/merge.svg" width="24" alt=""> 开源贡献
 
-| 项目 | 已合并的 PR |
+| 项目 | 已采纳的改动 |
 | :--- | :--- |
 | **[MyBatis-Plus](https://github.com/baomidou/mybatis-plus)** | [#7429](https://github.com/baomidou/mybatis-plus/pull/7429)　修正实体生成器对 PostgreSQL `real` 和 `float8` 的类型映射 |
 | **[GoUtil](https://github.com/gookit/goutil)** | [#520](https://github.com/gookit/goutil/pull/520)　打印 HTTP 响应后仍可解析 JSON，并保留原始读取错误 |
 | **[Fast Request](https://github.com/dromara/fast-request)** | [#435](https://github.com/dromara/fast-request/pull/435)　保留 URL 中的同名参数和复制 cURL 时的上传文件路径<br>[#430](https://github.com/dromara/fast-request/pull/430)　从文本切回表格时，保留 URL 和表单参数值中的 `=`<br>[#418](https://github.com/dromara/fast-request/pull/418)　导出 Postman 集合时跳过已禁用的表单字段 |
-
-### Lusor · 移动端自动化
-
-[Lusor](https://github.com/lusor-ai/lusor) 的维护者将以下改动合入主分支并发布，保留了我的共同作者署名。
-
-- **[v0.7.28](https://github.com/lusor-ai/lusor/releases/tag/v0.7.28)**　[识别「万」和「億」](https://github.com/lusor-ai/lusor/pull/188) · [区分 WDA 响应异常与连接失败](https://github.com/lusor-ai/lusor/pull/187) · [冷启动时跳过多余滚动](https://github.com/lusor-ai/lusor/pull/189)
-- **[v0.7.19](https://github.com/lusor-ai/lusor/releases/tag/v0.7.19)**　[读取 Android 下拉菜单](https://github.com/lusor-ai/lusor/pull/176) · [增加可选的按键输入检查](https://github.com/lusor-ai/lusor/pull/175)
+| **[Lusor](https://github.com/lusor-ai/lusor)**<br>[v0.7.28](https://github.com/lusor-ai/lusor/releases/tag/v0.7.28) · [v0.7.19](https://github.com/lusor-ai/lusor/releases/tag/v0.7.19) | [#189](https://github.com/lusor-ai/lusor/pull/189)　iOS 冷启动时跳过多余滚动<br>[#188](https://github.com/lusor-ai/lusor/pull/188)　识别中日文计数单位「万」和「億」<br>[#187](https://github.com/lusor-ai/lusor/pull/187)　区分 WDA 响应异常与连接失败<br>[#176](https://github.com/lusor-ai/lusor/pull/176)　读取 Android 下拉菜单<br>[#175](https://github.com/lusor-ai/lusor/pull/175)　增加可选的 Android 按键输入检查 |
 
 ## <img src="./assets/box.svg" width="24" alt=""> 其他个人项目
 
